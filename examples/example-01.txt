@@ -1,0 +1,24 @@
+.
+├── contracts/
+│   └── counter.compact
+├── build/
+│   └── counter/
+│       ├── contract.js
+│       ├── contract.d.ts
+│       ├── contract-info.json
+│       └── ...
+├── src/
+│   └── simulator/
+│       ├── counter-simulator.ts
+│       └── generated-driver.ts
+├── test/
+│   ├── unit/
+│   │   └── counter-simulator.test.ts
+│   └── integration/
+│       └── counter-stack.test.ts
+├── docker-compose.yml
+├── package.json
+├── tsconfig.json
+└── .github/
+    └── workflows/
+        └── ci.yml

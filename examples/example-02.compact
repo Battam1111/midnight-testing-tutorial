@@ -1,0 +1,9 @@
+export ledger value: Uint<32>;
+
+export circuit setValue(x: Uint<32>): [] {
+  value = disclose(x);
+}
+
+export circuit add(x: Uint<32>): [] {
+  value = disclose(value + x);
+}

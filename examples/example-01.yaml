@@ -1,0 +1,18 @@
+services:
+  midnight-node:
+    image: your-midnight-local-node-image
+    ports:
+      - "9944:9944"
+    healthcheck:
+      test: ["CMD", "sh", "-c", "your-healthcheck-command"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  midnight-indexer:
+    image: your-midnight-local-indexer-image
+    ports:
+      - "8080:8080"
+    depends_on:
+      midnight-node:
+        condition: service_healthy
